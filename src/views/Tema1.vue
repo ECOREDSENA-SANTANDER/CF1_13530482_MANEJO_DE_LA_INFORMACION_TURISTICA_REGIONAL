@@ -13,13 +13,13 @@
         .bloque-texto-g__texto.p-4
           p.mb-0 Se da inicio con la comprensión del concepto de turismo, como base para interpretar las definiciones utilizadas en el sector. De manera general, el turismo se entiende como el conjunto de actividades que realizan las personas cuando se desplazan y permanecen temporalmente en lugares diferentes a su entorno habitual, por motivos como el descanso, los negocios u otras razones personales. Una de las definiciones más reconocidas fue planteada por la Organización Mundial del Turismo (OMT, 1991), la cual establece que estas actividades se desarrollan durante viajes y estancias inferiores a un año. Esta definición ha sido ampliada posteriormente por la misma organización, otorgándole un carácter más amplio y flexible acorde con las dinámicas actuales.
 
+
             br
             br
             | Un aspecto fundamental del turismo es su carácter temporal, lo que implica que no se consideran turismo los desplazamientos con intención de residencia permanente ni los movimientos habituales. En este sentido, autores como Francés (2003) y Matute y Asanza (2006) coinciden en que el turismo supone una permanencia limitada con retorno al lugar de origen. Asimismo, se incluyen desplazamientos hacia segundas viviendas con fines recreativos, siempre que no exista intención de migrar definitivamente (Francés, 2003; Gurría, 2004).
 
       .cajon.color-secundario.p-5.mb-4(data-aos="fade-left")
         p A partir de esta base, surge el concepto de visitante, del cual se derivan las categorías de turista y excursionista. Según la OMT (2006a), el turismo abarca todas las actividades realizadas por visitantes durante una estancia menor a doce meses. Un visitante es toda persona que se traslada a un lugar distinto de su residencia habitual (Gurría, 2004), lo que permite diferenciar dos grupos principales.
-
         p Por un lado, el turista es aquel visitante que permanece en el destino por un tiempo igual o superior a 24 horas, lo que generalmente implica al menos una pernoctación. Sus motivaciones pueden incluir recreación, vacaciones, salud, estudio, religión, deporte o negocios. Por otro lado, el excursionista es el visitante cuya permanencia es inferior a 24 horas y que no pernocta en el lugar; en esta categoría se incluyen, por ejemplo, los visitantes de un solo día y los pasajeros de cruceros.
 
       .row.justify-content-center.mb-0(data-aos="fade-left")
@@ -185,7 +185,7 @@
             .col-7.col-md-4.col-lg-7
               img(src='@/assets/curso/Tema1/4.svg' alt='')
           h3.text-center Economía
-          p.text-center La situación económica que incluye, aspectos como el ingreso, la estabilidad laboral, la capacidad de ahorro y el acceso directo al crédito, define las preferencias de destino, duración, transporte y alojamiento.
+          p.text-center La situación económica, que incluye aspectos como el ingreso, la estabilidad laboral, la capacidad de ahorro y el acceso directo al crédito, define las preferencias de destino, duración, transporte y alojamiento. 
 
         .tarjeta.bg8.p-4
           .row.justify-content-center.mb-3
